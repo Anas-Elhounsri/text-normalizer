@@ -1,0 +1,27 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "text-normalizer",
+  "description": "Normalise free-text sample descriptions.",
+  "identifier": "https://github.com/Anas-Elhounsri/text-normalizer",
+  "codeRepository": "https://github.com/unknown-lab/text-normalizer",
+  "readme": "https://github.com/Anas-Elhounsri/text-normalizer/blob/main/README.md",
+  "license": "https://spdx.org/licenses/MIT",
+  "version": "1.2.0",
+  "programmingLanguage": {
+    "@type": "ComputerLanguage",
+    "name": "Python"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Anas",
+      "familyName": "El Hounsri",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "OEG"
+      }
+    }
+  ],
+  "dateModified": "2026-12-01"
+}
